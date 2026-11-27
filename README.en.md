@@ -1,4 +1,4 @@
-<a href="https://lidiaperside.com.br/en/"><img src="assets/lidia-perside.svg" alt="Lidia Perside — visit my website" width="100%"></a>
+<a href="https://lidiaperside.com.br/en/"><img src="assets/lidia-perside-v2.svg" alt="Lidia Perside — visit my website" width="100%"></a>
 
 [Português](README.md) &nbsp; / &nbsp; **English**
 
@@ -8,6 +8,8 @@ During my master’s at UFPE, I used machine learning to analyse defects that es
 
 ### Beyond the papers, still me
 
+<a href="https://santalily.com.br"><img src="assets/santa-lily.svg" width="48%" alt="Santa Lily — visit website"></a> <a href="https://jurie.com.br"><img src="assets/jurie.svg" width="48%" alt="Jurié — visit website"></a>
+
 [Santa Lily](https://santalily.com.br) is the part of my story with a door that opens onto the street. A clothing store, a pink storefront, a life that carries on while I write these lines. It belongs here because introducing myself through research alone would leave something out.
 
 With [Jurié](https://jurie.com.br), I bring a question from my research to **lawyers’ everyday work**: how do we keep work moving without losing what we have already understood? Between a client conversation, the documents for a case, and the next step to take, that thread is what I want to help preserve.
@@ -15,6 +17,10 @@ With [Jurié](https://jurie.com.br), I bring a question from my research to **la
 **Véu & Colheita** and **A Última Flor** are still in development. For now, I’m sharing their names. I’ll tell the rest as they take shape.
 
 ### What I have been researching
+
+<details>
+<summary>Papers and research tools</summary>
+
 
 A few papers and tools from this journey:
 
@@ -25,8 +31,8 @@ A few papers and tools from this journey:
 
 [More papers on Google Scholar](https://scholar.google.com/citations?user=1nGQreIAAAAJ&hl=en) · [Lattes CV](http://lattes.cnpq.br/0248621815801613)
 
+</details>
+
 ---
 
 [My website](https://lidiaperside.com.br/en/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/lidiaperside) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/lidiaperside/)
-
-<sub>The moon is a small personal detail, because I love it.</sub>

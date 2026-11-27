@@ -1,4 +1,4 @@
-<a href="https://lidiaperside.com.br/"><img src="assets/lidia-perside.svg" alt="Lidia Perside — visitar meu site" width="100%"></a>
+<a href="https://lidiaperside.com.br/"><img src="assets/lidia-perside-v2.svg" alt="Lidia Perside — visitar meu site" width="100%"></a>
 
 **Português** &nbsp; / &nbsp; [English](README.en.md)
 
@@ -8,6 +8,8 @@ No mestrado, na UFPE, trabalhei com aprendizado de máquina para analisar falhas
 
 ### Fora dos artigos, também sou eu
 
+<a href="https://santalily.com.br"><img src="assets/santa-lily.svg" width="48%" alt="Santa Lily — visitar site"></a> <a href="https://jurie.com.br"><img src="assets/jurie.svg" width="48%" alt="Jurié — visitar site"></a>
+
 A [Santa Lily](https://santalily.com.br) é a parte da minha história que tem uma porta para a rua. Uma loja de roupas, uma fachada rosa, uma vida que continua enquanto eu escrevo estas linhas. Ela está aqui porque me apresentar só pela pesquisa deixaria uma parte de fora.
 
 Com o [Jurié](https://jurie.com.br), levo para o cotidiano dos **advogados** uma pergunta que também acompanha minha pesquisa: como dar continuidade ao trabalho sem perder o que já foi entendido? Entre uma conversa com o cliente, os documentos de uma causa e a próxima providência, é esse fio que me interessa cuidar.
@@ -15,6 +17,10 @@ Com o [Jurié](https://jurie.com.br), levo para o cotidiano dos **advogados** um
 **Véu & Colheita** e **A Última Flor** ainda estão em desenvolvimento. Por enquanto, compartilho os nomes. O resto vou contando aos poucos.
 
 ### O que venho pesquisando
+
+<details>
+<summary>Artigos e ferramentas de pesquisa</summary>
+
 
 Alguns trabalhos desse percurso:
 
@@ -25,8 +31,8 @@ Alguns trabalhos desse percurso:
 
 [Mais artigos no Google Acadêmico](https://scholar.google.com/citations?user=1nGQreIAAAAJ&hl=pt-BR) · [Currículo Lattes](http://lattes.cnpq.br/0248621815801613)
 
+</details>
+
 ---
 
 [Meu site](https://lidiaperside.com.br/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/lidiaperside) &nbsp; · &nbsp; [Instagram](https://www.instagram.com/lidiaperside/)
-
-<sub>A lua ficou como um detalhe, porque gosto dela.</sub>
